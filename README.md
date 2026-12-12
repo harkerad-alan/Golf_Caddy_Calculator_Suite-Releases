@@ -67,6 +67,19 @@ Version history
 4.2.2
 Uses GSPro's live data feed for distance, elevation, wind, lie angle and course conditions
 Screen areas are found automatically, with a confirmation window, and found again when the screen size changes
+
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Calibri;}}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\sa200\sl276\slmult1\f0\fs22\lang9 END USER LICENSE AGREEMENT\par
+\par
+This is the End User License Agreement for Golf Club Calculator V1.0.\par
+\par
+By installing this software, you agree to the terms and conditions.\par
+\par
+1. This software is provided "as-is" without any warranty.\par
+2. You may use this software for personal use only.\par
+3. You may not redistribute this software without permission.\par
+
 Remembers where each player's ball stopped, for the right lie on every shot, including online players; re-tees after OB are recognised
 New carry-first recommendation: carry and rollout to finish near the flag, with the club and a +/- %
 Putting shows MPH and "@ stimp" alongside the adjusted distance
